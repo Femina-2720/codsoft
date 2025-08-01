@@ -1,0 +1,230 @@
+.generate1{
+   text-align: center;
+   font-size:3rem;
+   color:#3c096c;
+}
+label{
+   font-size:1.4rem;
+   margin-left:24.5%;
+   margin-top:2rem;
+}
+.Titlequiz input{
+  width:48%;
+  margin-top: 1rem;
+  margin-left:24.5%;
+  padding:16px;
+  font-size: 1rem;
+  border-radius:10px;
+
+}
+.Titlequiz input ,label{
+    display:grid;
+}
+.selectoption{
+    box-shadow: 2px 1px 6px black;
+    border: 2px;
+    margin-left:24%;
+    width:50%; 
+    padding-left:1rem;
+    padding-top:2rem;
+    border-radius: 16px;
+    padding-bottom: 2rem;
+    border-color: black; 
+}
+.selectoption select{
+    margin-left:1rem;
+    font-size: 1rem;
+    margin-right:1rem;
+    padding-left:1rem;
+    padding-right:2rem;
+    padding-top:0.6rem;
+    border-color: black;
+    border-width: 2px;
+    border-radius: 10px;
+    padding-bottom:0.6rem;
+}
+.enterquest{
+    margin-left:24.5%;
+    padding:1rem;
+    border-radius: 10px;
+    margin-top:1rem;
+    font-size: 1rem;
+    width:48%;
+}
+.option,.enterquest,.correct{
+    display:grid;
+}
+.option,.correct{
+    margin-left:24.5%;
+    font-size: 1rem;
+    border-radius: 10px;
+    margin-top:1rem;
+    padding:16px;
+    width:48%;
+}
+button{
+    display:grid;
+    margin-left:39%;
+    margin-top:2rem;
+    width:20%;
+    padding:7px;
+    font-size: 1rem;
+    background-color:#3c096c;
+    color:white;
+    border-radius: 10px;
+}
+.button2{
+     margin-bottom:3rem;
+}
+.top{
+    border: 2px;
+    box-shadow: 2px 1px 6px black;
+    width:80%;
+    border-radius: 19px;
+    padding-bottom:2rem;
+    padding-top:2rem;
+    margin-left:10rem;
+}
+.footer{
+      margin-top:6rem;
+      background-color: #240046;
+      color:rgb(255, 255, 255);
+      width:100%;
+      left:0;
+      right:0;
+    }
+  
+    .contents li ,.Foottext li,.contact li,.footContent li{
+      list-style: none;
+      padding-top:0.5rem;
+      font-size:1.3rem;
+    }
+    .Foottext,.footContent,.contact,.contents{
+      margin-bottom:3rem;
+      padding-top:0;
+      padding-left:12rem;
+    }
+    .headFooter{
+      display:flex;
+    }
+    .footer h1{
+      font-size:20px;
+      color:white;
+    }
+     .Terms{
+      font-size: 2rem;
+      margin-top:1rem;
+      text-align: center;
+      padding-bottom:3rem;
+    }
+    .footerImage{
+      display:flex;
+      gap:1rem;
+      margin-left:0;
+      padding-left:0;
+    }
+    .footerImage img{
+      width:35px;
+      border-radius: 20%;
+      height:35px;
+    }
+@media screen  and (max-width:767px) {
+    .top{
+        margin-left:auto;
+        margin-right: auto;
+        width:90%;
+        padding-top:0;
+    }
+    .selectoption{
+        display:grid;
+        box-shadow: none;
+        width:80%;
+        margin-left:auto;
+        margin-right:auto;
+    }
+    .selectoption select{
+        margin-top:1rem;
+    }
+    .generate1{
+        font-size: 2rem;
+    }
+    label{
+        margin-left:1rem;
+    }
+    .Titlequiz input,.correct,.option{
+        margin-left:1rem;
+        width:76%;
+    }
+    .enterquest{
+        margin-left:1rem;
+        width:77%;
+    }
+    button{
+        margin-left:3.5rem;
+        width:60%;
+    }
+     .contents ,.Foottext ,.contact ,.footContent {
+        margin-left:0;
+        padding-left: 0;
+    }
+   .contents li ,.Foottext li,.contact li,.footContent li{
+     padding-left:7rem;
+     font-size: 1rem;
+   }
+   .contents h1 ,.Foottext h1,.contact h1,.footContent h1{
+    margin-left:5.5rem;
+    margin-bottom: 0;
+    margin-top:0;
+    padding-top:1rem;
+   }
+   .footerImage {
+     display: none;
+    }
+    .contents h1 ,.Foottext h1 ,.contact h1,.footContent h1{
+      padding-top:0;
+      margin-top:0;
+    }
+    .contents  ,.Foottext ,.contact ,.footContent {
+      padding-bottom:0;
+      margin-bottom:0;
+    }
+}
+@media screen  and (max-width:1024px) and (min-width:768px) {
+    .top{
+        margin-left:auto;
+        margin-right:auto;
+    }
+    .selectoption{
+        width:90%;
+        margin-left:auto;
+        margin-right:auto;
+    }
+    .selectoption select{
+        margin-lefT:0;
+    }
+    .Titlequiz input,.correct,.option{
+        width:70%;
+        margin-left:5rem;
+    }
+    label{
+        margin-left:5rem;
+    }
+    .enterquest{
+        width:68%;
+        margin-left:5rem;
+    }
+    button{
+        width:40%;
+        margin-left:auto;
+        margin-right:auto;
+    }
+      .contents ,.Foottext ,.contact ,.footContent {
+    padding-left:0;
+    margin-left:3rem;
+    }
+    .footer,.headFooter{
+      width:100%;
+      left:0;
+      right:0;
+    }
+}

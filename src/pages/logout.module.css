@@ -1,0 +1,111 @@
+.top{
+    text-align: center;
+    font-size: 5rem;
+    color:#3c096c;
+    margin-top:8rem;
+}
+.mid h1{
+    text-align: center;
+}
+.mid button{
+    margin-top:5rem;
+    padding:0.7rem;
+    font-size:1.5rem;
+    margin-left:40%;
+    background-color:#3c096c;
+}
+.footer{
+      margin-top:6rem;
+      background-color:#240046;
+      color:rgb(255, 255, 255);
+      width:100%;
+      left:0;
+      right:0;
+    }
+  
+    .contents li ,.Foottext li,.contact li,.footContent li{
+      list-style: none;
+      padding-top:0.5rem;
+      font-size:1.3rem;
+    }
+    .Foottext,.footContent,.contact,.contents{
+      margin-bottom:3rem;
+      padding-top:0;
+      padding-left:12rem;
+    }
+    .headFooter{
+      display:flex;
+    }
+    .footer h1{
+      font-size:20px;
+        color:white;
+    }
+     .Terms{
+      font-size: 2rem;
+      margin-top:1rem;
+      text-align: center;
+      padding-bottom:3rem;
+    }
+    .footerImage{
+      display:flex;
+      gap:1rem;
+      margin-left:0;
+      padding-left:0;
+    }
+    .footerImage img{
+      width:35px;
+      border-radius: 20%;
+      height:35px;
+    }
+
+@media screen  and (max-width:768px) {
+    .top{
+        font-size:3rem;
+        margin-top:7rem;
+    }
+    .mid h1{
+        margin-top:5rem;
+    }
+    .mid button{
+        width:60%;
+        margin-left:auto;
+        margin-right:auto;
+    }
+     .contents ,.Foottext ,.contact ,.footContent {
+        margin-left:0;
+        padding-left: 0;
+    }
+   .contents li ,.Foottext li,.contact li,.footContent li{
+     padding-left:7rem;
+     font-size: 1rem;
+   }
+   .contents h1 ,.Foottext h1,.contact h1,.footContent h1{
+    margin-left:5.5rem;
+    margin-bottom: 0;
+    margin-top:0;
+    padding-top:1rem;
+   }
+   .footerImage {
+     display: none;
+    }
+    .contents h1 ,.Foottext h1 ,.contact h1,.footContent h1{
+      padding-top:0;
+      margin-top:0;
+    }
+    .contents  ,.Foottext ,.contact ,.footContent {
+      padding-bottom:0;
+      margin-bottom:0;
+    }
+    
+}
+@media screen  and (max-width:1024px) and (min-width:768px){
+    .contents ,.Foottext ,.contact ,.footContent {
+    padding-left:0;
+    margin-left:3rem;
+    }
+    .footer,.headFooter{
+      width:100%;
+      left:0;
+      right:0;
+    }
+}

@@ -1,0 +1,148 @@
+.login{
+    box-shadow: 2px 1px 6px black;
+    border: 2px;
+    padding-bottom: 2rem;
+    width:60%;
+    margin-left:auto;
+    margin-right:auto;
+    border-radius:16px;
+}
+.login label{
+    margin-left:15rem;
+}
+.login input{
+    width:45%;
+    font-size: 1rem;
+    margin-left:15rem;
+    margin-top:1rem;
+    padding:1rem;
+    border-radius:10px;
+}
+.login h2{
+    color:#240046;
+    margin-top:7rem;
+    text-align: center;
+    font-size: 3.4rem;
+}
+.login h5{
+    text-align: center;
+    font-size: 2rem;
+    margin-top: 1rem;
+    margin-bottom:1rem;
+}
+.navreg{
+    font-size: 2rem;
+    margin-left:43%;
+}
+.loginbut{
+    padding:0.5rem;
+    font-size: 1.3rem;;
+}
+.footer{
+      margin-top:6rem;
+      background-color: #240046;
+      color:rgb(255, 255, 255);
+      width:100%;
+      left:0;
+      right:0;
+    }
+  
+    .contents li ,.Foottext li,.contact li,.footContent li{
+      list-style: none;
+      padding-top:0.5rem;
+      font-size:1.3rem;
+    }
+    .Foottext,.footContent,.contact,.contents{
+      margin-bottom:3rem;
+      padding-top:0;
+      padding-left:12rem;
+    }
+    .headFooter{
+      display:flex;
+    }
+    .footer h1{
+      font-size:20px;
+        color:white;
+    }
+     .Terms{
+      font-size: 2rem;
+      margin-top:1rem;
+      text-align: center;
+      padding-bottom:3rem;
+    }
+    .footerImage{
+      display:flex;
+      gap:1rem;
+      margin-left:0;
+      padding-left:0;
+    }
+    .footerImage img{
+      width:35px;
+      border-radius: 20%;
+      height:35px;
+    }
+@media screen and (max-width:767px){
+    .login{
+        width: 95%;
+        margin-left:auto;
+        margin-right:auto;
+    }
+    .login label{
+        margin-top:1rem;
+        margin-left:2rem;
+    }
+    .login input{
+        width:70%;
+        margin-left:2rem;
+    }
+    .navreg{
+        font-size: 2rem;
+        margin-left:6rem;
+   }
+    .login h2{
+        margin-bottom:1px;
+    }
+     .contents ,.Foottext ,.contact ,.footContent {
+        margin-left:0;
+        padding-left: 0;
+    }
+   .contents li ,.Foottext li,.contact li,.footContent li{
+     padding-left:7rem;
+     font-size: 1rem;
+   }
+   .contents h1 ,.Foottext h1,.contact h1,.footContent h1{
+    margin-left:5.5rem;
+    margin-bottom: 0;
+    margin-top:0;
+    padding-top:1rem;
+   }
+   .footerImage {
+     display: none;
+    }
+    .contents h1 ,.Foottext h1 ,.contact h1,.footContent h1{
+      padding-top:0;
+      margin-top:0;
+    }
+    .contents  ,.Foottext ,.contact ,.footContent {
+      padding-bottom:0;
+      margin-bottom:0;
+    }
+}
+@media screen  and (min-width:768px) and (max-width:1024px) {
+    .login label {
+        margin-left:2rem;
+    }
+    .login input{
+        margin-left:2rem;
+        width:75%;
+    }
+    .contents ,.Foottext ,.contact ,.footContent {
+    padding-left:0;
+    margin-left:3rem;
+    }
+    .footer,.headFooter{
+      width:100%;
+      left:0;
+      right:0;
+    }
+}
