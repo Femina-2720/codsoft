@@ -1,70 +1,89 @@
-# Getting Started with Create React App
+# Quizy Learn 🎓
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Quizy Learn is a full-stack MERN quiz application I built when I was first learning web development. Looking back, this project was my personal sandbox for figuring out how a React frontend actually talks to a Node/Express backend, how to handle user authentication with sessions, and how to structure MongoDB collections. 
 
-## Available Scripts
+It’s an older project of mine, so there are definitely some beginner quirks in the architecture (like defining the User model inside the database config file!), but it laid the foundation for the full-stack engineering I do today. I'm keeping it here as a milestone of my learning journey.
 
-In the project directory, you can run:
+## 🚀 Features
 
-### `npm start`
+*   **User Authentication:** Secure registration, login, and logout flows using `bcrypt` for password hashing and `express-session` for cookie-based session management.
+*   **Custom Quiz Creation:** Authenticated users can generate their own quizzes, dynamically adding questions, multiple-choice options, and assigning correct answers.
+*   **Quiz Explorer:** A search and filter interface to find quizzes by keyword, category (e.g., Python, JavaScript, C), difficulty level, or language.
+*   **Interactive Gameplay:** Users can play through quizzes, track their selected answers, and receive a calculated final score upon submission.
+*   **Responsive UI:** A clean, CSS-module-driven interface that works across desktop and mobile devices.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 🛠️ Tech Stack
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+**Frontend**
+*   **React.js** (Bootstrapped with Create React App)
+*   **React Router DOM** for client-side navigation
+*   **Axios** for handling HTTP requests and sending credentials
+*   **Vanilla CSS / CSS Modules** for scoped component styling
 
-### `npm test`
+**Backend**
+*   **Node.js & Express.js** for the REST API
+*   **MongoDB & Mongoose** for database schemas and queries
+*   **express-session** for stateful authentication
+*   **bcrypt** for security
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 📂 Project Structure
 
-### `npm run build`
+A quick look at how the code is organized:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```text
+femina-2720-quizup/
+├── backend/                  # Express server and API logic
+│   ├── config/               # Database connection & User Schema
+│   ├── middleware/           # Session-based auth protection
+│   ├── models/               # Mongoose schemas (Quiz)
+│   ├── routes/               # API endpoints (Auth, Quizzes)
+│   └── server.js             # Entry point (runs on port 3001)
+├── public/                   # Static assets
+└── src/                      # React frontend
+    ├── components/           # Reusable UI (Navbar)
+    ├── pages/                # Main views (Home, Login, QuizPlay, etc.)
+    └── App.js                # Route configuration (runs on port 3000)
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 💻 Getting Started
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+If you want to spin this up locally and see how it works under the hood, you'll need Node.js and MongoDB installed on your machine.
 
-### `npm run eject`
+### 1. Clone the repository
+```bash
+git clone <repository-url>
+cd femina-2720-quizup
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 2. Set up the Backend
+Open a terminal and navigate to the root directory to install the backend dependencies.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```bash
+npm install
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Make sure your local MongoDB instance is running. By default, the app looks for `mongodb://localhost:27017/Thedata2`. Start the server:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+```bash
+cd backend
+node server.js
+```
+*The backend should now be running on `http://localhost:3001`.*
 
-## Learn More
+### 3. Set up the Frontend
+Open a new terminal tab, navigate back to the root directory, and start the React app.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+npm start
+```
+*The frontend will start on `http://localhost:3000`.*
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 🧠 Lessons Learned
 
-### Code Splitting
+Since this was an early learning project, building it taught me a few critical things:
+*   **Session Management:** I learned how to set up `express-session` with `httpOnly` cookies to keep users logged in securely without exposing tokens to the client side.
+*   **State Management in React:** Handling complex state objects (like an array of question objects, each containing its own array of options) was a massive level-up for my React skills.
+*   **CORS:** I spent a good amount of time debugging why my frontend couldn't talk to my backend, which taught me exactly how to configure CORS to accept credentials from specific origins.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+*Created by Femina.*
